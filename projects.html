@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Galeri Proyek | Portofolio Maudy Ayunda</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Navigation Menu -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">Maudy<span>Ayunda</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Buka menu">☰</button>
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="about.html">Tentang</a></li>
+          <li><a href="projects.html" class="active">Proyek</a></li>
+          <li><a href="articles.html">Artikel</a></li>
+          <li><a href="contact.html">Kontak</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Page Header -->
+    <section class="page-header">
+      <div class="container">
+        <h1>Galeri Proyek &amp; Karya</h1>
+        <p>Eksplorasi karya dan inisiatif Maudy Ayunda yang dikelompokkan berdasarkan kategori bidang.</p>
+      </div>
+    </section>
+
+    <!-- Gallery + Category Filter -->
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar" role="group" aria-label="Filter kategori proyek">
+          <button class="filter-btn active" data-filter="all">Semua Kategori</button>
+          <button class="filter-btn" data-filter="bisnis">Bisnis &amp; Keberlanjutan</button>
+          <button class="filter-btn" data-filter="pendidikan">Pendidikan &amp; Sosial</button>
+          <button class="filter-btn" data-filter="film">Film</button>
+          <button class="filter-btn" data-filter="musik">Musik</button>
+          <button class="filter-btn" data-filter="buku">Buku &amp; Literasi</button>
+        </div>
+
+        <div class="grid-3">
+          <!-- Proyek 1 -->
+          <article class="card" data-category="bisnis">
+            <img src="assets/images/fromthisisland.jpeg" alt="From This Island" class="card-img" />
+            <div class="card-body">
+              <span class="badge">Bisnis &amp; Keberlanjutan</span>
+              <h3>From This Island</h3>
+              <p>
+                Merek perawatan kulit asal Indonesia yang didirikan bersama Patricia Davina. Mengangkat bahan botani khas Nusantara seperti teh hitam Jawa, kulit manggis, jambu biji, dan buah merah Papua berbasis riset modern.
+              </p>
+              <div class="card-meta">Tahun: 2023 – Sekarang</div>
+            </div>
+          </article>
+
+          <!-- Proyek 2 -->
+          <article class="card" data-category="pendidikan">
+            <img src="assets/images/f4.jpeg" alt="Maudy Ayunda Foundation" class="card-img" />
+            <div class="card-body">
+              <span class="badge">Pendidikan &amp; Sosial</span>
+              <h3>Maudy Ayunda Foundation</h3>
+              <p>
+                Yayasan sosial yang berfokus pada perluasan akses pendidikan dan pengembangan kapasitas anak muda Indonesia melalui program beasiswa, mentorship karier, serta lokakarya berpikir kritis.
+              </p>
+              <div class="card-meta">Status: Berkelanjutan</div>
+            </div>
+          </article>
+
+          <!-- Proyek 3 -->
+          <article class="card" data-category="film">
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 6px; padding: 6px; background: #f4f4f4;" class="card-img">
+  <img src="assets/images/perahukertas.jpeg" alt="Perahu Kertas" style="width: 100%; height: 100%; object-fit: contain;" />
+  <img src="assets/images/habibie&ainun.jpeg" alt="Habibie & Ainun 3" style="width: 100%; height: 100%; object-fit: contain;" />
+</div>
+            <div class="card-body">
+              <span class="badge">Film</span>
+              <h3>Perahu Kertas &amp; Habibie &amp; Ainun 3</h3>
+              <p>
+                Dua tonggak penting dalam perjalanan seni peran layar lebar Maudy Ayunda memerankan karakter Kugy dalam adaptasi novel <em>Perahu Kertas</em> serta sosok Ainun muda dalam biopik <em>Habibie &amp; Ainun 3</em>.
+              </p>
+              <div class="card-meta">Tahun: 2012 – 2019</div>
+            </div>
+          </article>
+
+          <!-- Proyek 4 -->
+          <article class="card" data-category="musik">
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 6px; padding: 6px; background: #f4f4f4;" class="card-img">
+  <img src="assets/images/theoxygen.jpeg" alt="The Oxygen" style="width: 100%; height: 100%; object-fit: contain;" />
+  <img src="assets/images/thehiddentapes.jpeg" alt="The Hidden Tapes: Vol.1" style="width: 100%; height: 100%; object-fit: contain;" />
+</div>
+            <div class="card-body">
+              <span class="badge">Musik</span>
+              <h3>Album Oxygen &amp; The Hidden Tapes: Vol. 1</h3>
+              <p>
+                Karya musik yang menampilkan kedewasaan penulisan lagu Maudy Ayunda. <em>Oxygen</em> mengeksplorasi refleksi diri dan energi positif, sementara <em>The Hidden Tapes: Vol. 1</em> ditulis selama masa studinya.
+              </p>
+              <div class="card-meta">Tahun: 2018 – 2021</div>
+            </div>
+          </article>
+
+          <!-- Proyek 5 -->
+          <article class="card" data-category="buku">
+            <img src="assets/images/dt2.jpeg" alt="Buku Dear Tomorrow" class="card-img" />
+            <div class="card-body">
+              <span class="badge">Buku &amp; Literasi</span>
+              <h3>Buku Dear Tomorrow</h3>
+              <p>
+                Buku kumpulan catatan reflektif, kutipan, dan pemikiran personal tentang mimpi, kegagalan, pendewasaan diri, serta keberanian mengenal potensi diri sendiri bagi pembaca muda.
+              </p>
+              <div class="card-meta">Tahun: 2018</div>
+            </div>
+          </article>
+
+          <!-- Proyek 6 -->
+          <article class="card" data-category="buku">
+            <img src="assets/images/kina'sstory.jpeg" alt="Seri Buku Anak Kina's Story" class="card-img" />
+            <div class="card-body">
+              <span class="badge">Buku &amp; Literasi</span>
+              <h3>Kina's Story &amp; A Forest of Fables</h3>
+              <p>
+                Kontribusi pada literasi anak Indonesia, dimulai dari buku dongeng debut <em>A Forest of Fables</em> (2005) hingga seri cerita anak bilingual <em>Kina's Story</em> yang menanamkan rasa ingin tahu dan empati.
+              </p>
+              <div class="card-meta">Tahun: 2005 &amp; Berkelanjutan</div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>Maudy Ayunda Portfolio</h3>
+          <p>
+            Dokumentasi perjalanan pendidikan, karya seni, kepenulisan, dan kewirausahaan sosial Ayunda Faza Maudya.
+          </p>
+        </div>
+        <div>
+          <h4>Navigasi</h4>
+          <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="about.html">Tentang &amp; Profil</a></li>
+            <li><a href="projects.html">Galeri Proyek</a></li>
+            <li><a href="articles.html">Artikel &amp; Esai</a></li>
+            <li><a href="contact.html">Kontak</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Kontak &amp; Tautan</h4>
+          <ul>
+            <li>Lokasi: Aceh, Indonesia</li>
+            <li>Email: kontak.portofolio@gmail.com</li>
+            <li>Web Resmi: maudyayunda.com</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Portofolio Maudy Ayunda. Dibuat sebagai Proyek UAS Mata Kuliah Desain Web.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

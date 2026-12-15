@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kontak | Portofolio Maudy Ayunda</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Navigation Menu -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">Maudy<span>Ayunda</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Buka menu">☰</button>
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="about.html">Tentang</a></li>
+          <li><a href="projects.html">Proyek</a></li>
+          <li><a href="articles.html">Artikel</a></li>
+          <li><a href="contact.html" class="active">Kontak</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Page Header -->
+    <section class="page-header">
+      <div class="container">
+        <h1>Hubungi &amp; Terhubung</h1>
+        <p>Tertarik berdiskusi seputar kolaborasi proyek, pendidikan, literasi, atau menyampaikan masukan terkait website ini? Kirimkan pesan Anda di bawah ini.</p>
+      </div>
+    </section>
+
+    <!-- Contact Info & Form -->
+    <section class="section">
+      <div class="container contact-grid">
+        <div class="contact-info-box">
+          <span class="badge">Informasi Kontak</span>
+          <h2>Saluran Komunikasi</h2>
+          <p style="color: var(--text-secondary);">
+            Gunakan detail berikut atau formulir di samping untuk menghubungi tim pengelola portofolio.
+          </p>
+          <ul class="contact-detail-list">
+            <li>
+              <strong>Lokasi</strong>
+              Aceh, Indonesia
+            </li>
+            <li>
+              <strong>Email Korespondensi</strong>
+              kontak.portofolio@gmail.com
+            </li>
+            <li>
+              <strong>Situs Resmi Tokoh</strong>
+              maudyayunda.com
+            </li>
+            <li>
+              <strong>Media Sosial</strong>
+              Instagram: @Portofolio_09 YouTube: Portofolio 
+            </li>
+          </ul>
+        </div>
+
+        <div class="contact-form-box">
+          <span class="badge">Formulir Pesan</span>
+          <h2>Kirim Pesan Langsung</h2>
+          <form id="contactForm">
+            <div class="form-group">
+              <label for="nama">Nama Lengkap *</label>
+              <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap Anda" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Alamat Email *</label>
+              <input type="email" id="email" name="email" placeholder="nama@email.com" required />
+            </div>
+            <div class="form-group">
+              <label for="topik">Topik Pesan *</label>
+              <select id="topik" name="topik" required>
+                <option value="">-- Pilih Topik --</option>
+                <option value="kolaborasi">Kolaborasi Proyek</option>
+                <option value="pembicara">Undangan Pembicara / Diskusi</option>
+                <option value="pendidikan">Program Pendidikan &amp; Literasi</option>
+                <option value="masukan">Masukan Website Portofolio</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="pesan">Isi Pesan *</label>
+              <textarea id="pesan" name="pesan" rows="5" placeholder="Tuliskan pesan Anda secara lengkap..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Kirim Pesan</button>
+            <div class="form-status" id="formStatus" role="status"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>Maudy Ayunda Portfolio</h3>
+          <p>
+            Dokumentasi perjalanan pendidikan, karya seni, kepenulisan, dan kewirausahaan sosial Ayunda Faza Maudya.
+          </p>
+        </div>
+        <div>
+          <h4>Navigasi</h4>
+          <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="about.html">Tentang &amp; Profil</a></li>
+            <li><a href="projects.html">Galeri Proyek</a></li>
+            <li><a href="articles.html">Artikel &amp; Esai</a></li>
+            <li><a href="contact.html">Kontak</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Kontak &amp; Tautan</h4>
+          <ul>
+            <li>Lokasi: Aceh, Indonesia</li>
+            <li>Email: kontak.portofolio@gmail.com</li>
+            <li>Web Resmi: maudyayunda.com</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Portofolio Maudy Ayunda. Dibuat sebagai Proyek UAS Mata Kuliah Desain Web.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
